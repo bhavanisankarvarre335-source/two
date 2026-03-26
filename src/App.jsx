@@ -1,8 +1,9 @@
 export default function App(){
   return(
     <>
-    <h1>I am app component</h1>
-    <h1>gattiga anukovali </h1></>
-    
+    <div>I am app component</div>
+    <h1>gattiga anukovali </h1>
+    <p>changes chesanu</p>
+    </>
   )
 }
